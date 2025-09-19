@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: hubspot
+    schema: public   # replace with schema where your hubspot table lives
+    tables:
+      - name: hubspot_direct_companies
+

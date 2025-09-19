@@ -1,0 +1,4 @@
+# dbt_project.yml
+name: company_snapshots_dbt
+profile: company_snapshots  # must match a profile in profiles.yml
+
